@@ -1,0 +1,20 @@
+# Сборка
+dist/
+build/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Рабочие файлы и записи
+tmp_*
+*.wav
+
+# Редакторы и система
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
